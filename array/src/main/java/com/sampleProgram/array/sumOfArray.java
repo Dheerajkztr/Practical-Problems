@@ -6,7 +6,8 @@ public class sumOfArray {
         int sum=0;
         for(int i :array){
             sum=sum+i;
-            System.out.println("sum :" +sum);
+
         }
+        System.out.println("sum :" +sum);
     }
 }
